@@ -1,12 +1,12 @@
 # JYRA AI
 
-[Live website](https://jyra-ai.vercel.app) · [GitHub repository](https://github.com/shanajtech/JYRA-AI)
+A Windows-first AI companion prototype built with React, TypeScript, and a local Node.js and SQLite backend. The desktop version uses a Tauri v2 scaffold.
 
-The live site is a website/dashboard preview with deployable shared-cloud services. Online features stay unavailable until the owner supplies server credentials. End users do not enter AI keys.
+[Open the web preview](https://jyra-ai.vercel.app) · [Known issues](KNOWN_ISSUES.md)
 
-Windows-first React + TypeScript desktop companion prototype with a Tauri v2 scaffold and a local Node.js/SQLite backend.
-
-**Work in progress.** The owner reports that memory recall and Bengali conversation/voice still do not work reliably in their browser. Passing automated tests does not mean those user-facing issues are resolved. See [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
+- **Local workspace:** Chat, saved notes, tasks, and alarms.
+- **Language:** Experimental Bengali, English, and Banglish support.
+- **Project status:** In development. Memory recall and Bengali conversation and voice are still unreliable. Online features in the dashboard preview require server configuration by the project owner.
 
 ## Start locally
 
